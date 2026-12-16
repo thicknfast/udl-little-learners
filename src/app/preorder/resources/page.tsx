@@ -126,9 +126,9 @@ const RESOURCES: PreorderResource[] = [
     availableFrom: "2026-12-15",
   },
   {
-    title: "Pre-Order Bonus Folder",
+    title: "Reader Bonus Folder",
     description:
-      "All pre-order bonus materials in one place. Bookmark this folder — Jeff will add more content here as the launch approaches.",
+      "All your reader bonus materials in one place. Bookmark this folder so you can come back anytime.",
     icon: "📁",
     label: "Open Bonus Folder",
     href: "https://drive.google.com/drive/folders/1kKL-J8ivApgBs8OHYqZOiO5ff1fXPdTA?usp=drive_link",

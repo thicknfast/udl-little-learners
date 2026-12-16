@@ -3,7 +3,6 @@
 import { useState, FormEvent } from "react";
 import { Container } from "@/components/Container";
 import Image from "next/image";
-import { ComingSoonButton } from "@/components/ComingSoonButton";
 import {
   PREORDER_ROLES,
   PREORDER_SCHOOL_TYPES,
@@ -141,8 +140,30 @@ export default function PreorderClient({ launched }: { launched: boolean }) {
                 >
                   Barnes &amp; Noble
                 </a>
-                <ComingSoonButton label="Bookshop.org" />
-                <ComingSoonButton label="Books-a-Million" />
+                <a
+                  href="https://bookshop.org/p/books/udl-for-little-learners-practical-strategies-for-early-childhood-educators-jeff-horwitz/b626b545a98f946a?ean=9781394414666"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-full bg-blue px-6 py-3 text-center font-display font-bold text-white shadow-md transition hover:bg-blue-dark"
+                >
+                  Bookshop.org
+                </a>
+                <a
+                  href="https://www.booksamillion.com/p/Udl-Little-Learners/Jeff-Horwitz/9781394414666"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-full bg-blue px-6 py-3 text-center font-display font-bold text-white shadow-md transition hover:bg-blue-dark"
+                >
+                  Books-a-Million
+                </a>
+                <a
+                  href="https://uk.bookshop.org/p/books/udl-for-little-learners-practical-strategies-for-early-childhood-educators-jeff-horwitz/401bebde42327ba8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-full bg-blue px-6 py-3 text-center font-display font-bold text-white shadow-md transition hover:bg-blue-dark"
+                >
+                  Bookshop.org UK
+                </a>
               </div>
             </div>
           </div>
