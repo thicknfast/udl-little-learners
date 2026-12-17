@@ -159,6 +159,7 @@ photos:                                # For type: photo — list of image paths
   - /images/calm-spaces/calm-space-1.jpg
 order: 1                               # Sort order within the chapter/section
 featured: true                         # Optional — shows resource in "Featured" section at top of /resources
+beyondTheBook: true                    # Optional — newer addition not mentioned in the book; shows a "Beyond the Book" badge
 ---
 
 MDX body content goes here. Supports markdown headings, lists, bold, links, etc.
@@ -218,8 +219,9 @@ The book has 3 parts + bonus materials. This structure is defined in `src/lib/ty
 3. Write the MDX body (a brief description + usage tips)
 4. If it's a downloadable PDF, place the PDF in `public/resources/`
 5. If it's a photo gallery, place images in `public/images/your-folder/` and list them in the `photos` array
-6. Run `npx next build` to verify it compiles
-7. Run `git push` to deploy
+6. If the resource isn't mentioned in the book, add `beyondTheBook: true` so it gets the "Beyond the Book" badge
+7. Run `npx next build` to verify it compiles
+8. Run `git push` to deploy
 
 ### How to Edit Homepage Content
 

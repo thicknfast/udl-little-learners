@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Resource, RESOURCE_TYPE_LABELS } from "@/lib/types";
+import { BeyondTheBookBadge } from "@/components/BeyondTheBookBadge";
 
 const TYPE_COLORS: Record<string, string> = {
   "bonus-chapter": "bg-pink/10 text-pink",
@@ -56,17 +57,18 @@ export function ResourceCard({ resource }: { resource: Resource }) {
       <p className="mt-2 text-sm leading-relaxed text-text-light">
         {resource.description}
       </p>
-      <div className="mt-auto pt-3">
+      <div className="mt-auto flex flex-wrap items-center gap-2 pt-3">
         <span
           className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${colorClass}`}
         >
           {RESOURCE_TYPE_LABELS[resource.type]}
         </span>
         {resource.chapter && (
-          <span className="ml-2 text-xs text-text-light">
+          <span className="text-xs text-text-light">
             Chapter {resource.chapter}
           </span>
         )}
+        {resource.beyondTheBook && <BeyondTheBookBadge />}
       </div>
     </Link>
   );

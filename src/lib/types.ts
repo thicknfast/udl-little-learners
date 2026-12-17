@@ -27,6 +27,9 @@ export interface ResourceFrontmatter {
   // Visitors fill out a short form (name, role, email, newsletter choice)
   // before the download/open buttons appear.
   gated?: boolean;
+  // A newer addition to the hub that isn't mentioned in the book.
+  // Shows a "Beyond the Book" badge on the card and detail page.
+  beyondTheBook?: boolean;
 }
 
 export interface Resource extends ResourceFrontmatter {

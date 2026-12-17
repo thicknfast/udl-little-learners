@@ -7,6 +7,7 @@ import { ResourceCard } from "@/components/ResourceCard";
 import { PhotoSlideshow } from "@/components/PhotoSlideshow";
 import { getAllResources, getResourceBySlug } from "@/lib/resources";
 import { RESOURCE_TYPE_LABELS } from "@/lib/types";
+import { BeyondTheBookBadge } from "@/components/BeyondTheBookBadge";
 import type { Metadata } from "next";
 
 // Re-render hourly so date-gated resources appear on launch day without a redeploy.
@@ -84,6 +85,7 @@ export default async function ResourceDetail({
                 {resource.chapterTitle && `: ${resource.chapterTitle}`}
               </span>
             )}
+            {resource.beyondTheBook && <BeyondTheBookBadge />}
           </div>
           <h1 className="mt-3 font-display text-3xl font-extrabold text-text sm:text-4xl">
             {resource.title}
