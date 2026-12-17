@@ -55,7 +55,7 @@ export async function POST(request: Request) {
   const formspreeRes = await fetch(FORMSPREE_URL, {
     method: "POST",
     headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify({ ...body, _subject: `Pre-order Bonus Claim — ${body.name}` }),
+    body: JSON.stringify({ ...body, _subject: `Order Bonus Claim — ${body.name}` }),
   });
 
   if (!formspreeRes.ok) {
