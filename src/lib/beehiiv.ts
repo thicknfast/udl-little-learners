@@ -28,6 +28,8 @@ export async function addBeehiivSubscriber(email: string, opts: AddSubscriberOpt
     body: JSON.stringify({
       email,
       utm_source: opts.utmSource,
+      // API signups skip the publication's welcome email unless asked for it.
+      send_welcome_email: true,
       ...(opts.customFields ? { custom_fields: opts.customFields } : {}),
     }),
   });
