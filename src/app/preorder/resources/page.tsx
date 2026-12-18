@@ -74,7 +74,7 @@ const RESOURCES: PreorderResource[] = [
   {
     title: "Quick Win Cards",
     description:
-      "30 printable cards, each with a single, immediately actionable UDL strategy. Cut them apart, pull one a week, or use them as a team discussion starter. No planning required — just pick one and try it.",
+      "18 printable cards (one for every chapter of the book, plus a closing card), each with a single, immediately actionable UDL strategy. Cut them apart, pull one a week, or use them as a team discussion starter. No planning required — just pick one and try it.",
     icon: "⚡",
     label: "Download PDF",
     href: "/resources/quick-win-cards.pdf",
